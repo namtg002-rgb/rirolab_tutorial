@@ -47,3 +47,24 @@ cd ~/manipulation_ws
 source /opt/ros/humble/setup.bash
 source ./install/local_setup.bash
 ros2 run ur5_demo tutorial_1_blockstacking_pub
+
+<콜라 붓기>
+터미널 1
+cd ~/manipulation_ws
+source /opt/ros/humble/setup.bash
+source ./install/local_setup.bash
+export LIBGL_ALWAYS_SOFTWARE=1
+export MESA_GL_VERSION_OVERRIDE=3.3
+ros2 launch ur5_dmp ur5_sim.launch.py
+
+터미널 2
+cd ~/manipulation_ws
+source /opt/ros/humble/setup.bash
+source ./install/local_setup.bash
+ros2 launch ur5_dmp tutorial.launch.py
+
+- DMP OPTION:
+     + Option N1: Visualization + Replay.
+     + Option N2: Learning + Reproduction.
+     + Option N3: Learning + Adaptation.
+
